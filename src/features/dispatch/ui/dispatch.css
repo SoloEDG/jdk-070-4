@@ -1,0 +1,49 @@
+/* 双车调度面板样式 */
+.dispatch{max-width:1340px;margin:auto;padding:30px 32px 45px}
+.scenarioTabs{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+.scenarioTabs button{padding:8px 14px;font-size:13px}
+.scenarioTabs button.active{background:var(--mint);color:#172c3c;font-weight:bold;border-color:var(--mint)}
+.scenarioDesc{color:var(--muted);font-size:13px;margin-bottom:16px;max-width:900px;line-height:1.6}
+.dispatchGrid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
+.left,.right section,.mapBox{border:1px solid var(--line);border-radius:12px;background:#1d2944;overflow:hidden}
+.mapBox canvas{display:block;width:100%}
+.playBar{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;background:#1d2944;flex-wrap:wrap}
+.playBar label{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;flex:1;min-width:200px}
+.playBar input{flex:1}
+.tickLog{margin-top:14px;padding:14px 16px}
+.tickLog h3{margin:0 0 8px;font-size:14px}
+.tickLog p{font:12px/1.7 monospace;color:#c0d5f3;display:flex;gap:8px;align-items:baseline;margin:4px 0}
+.tickLog i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none;transform:translateY(2px)}
+.right{display:flex;flex-direction:column;gap:14px}
+.right section{padding:15px}
+.right h3{font-size:14px;margin:0 0 10px}
+.delaySlider{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--muted)}
+.delaySlider b{color:var(--mint);font-size:20px;font-family:monospace}
+.hint{color:var(--muted);font-size:11px;line-height:1.6;margin:8px 0 0}
+.verdict.ok{border-color:#32655f;background:#14323c}
+.verdict.bad{border-color:#7d3b4d;background:#3a1d28}
+.verdict h3{font-size:14px;margin:0 0 8px}
+.verdict.bad h3{color:#ff9db1}
+.verdict.ok h3{color:var(--mint)}
+.verdict p{font-size:12px;line-height:1.6;margin:4px 0;color:#d7e3f8}
+.delivery{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+.delivery th,.delivery td{border:1px solid #32504d;padding:6px 7px;text-align:center;font-family:monospace}
+.delivery th{color:var(--muted);font-weight:normal}
+.delivery b{color:var(--mint)}
+.sweep .intervals{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);margin-bottom:10px}
+.chip{padding:4px 9px;font-size:12px;border-radius:20px}
+.chip.ok{border-color:#32655f;color:var(--mint);background:#14323c}
+.chip.none{border-color:#7d3b4d;color:#ff9db1;background:#3a1d28;cursor:default}
+.strip{display:flex;gap:3px;flex-wrap:wrap}
+.strip .cell{width:27px;height:34px;padding:2px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:11px monospace;border-radius:5px}
+.strip .cell i{font-style:normal;font-size:10px;opacity:.85}
+.strip .cell.ok{background:#2c6e5f;border-color:#3f9c86}
+.strip .cell.cell{background:#7d3b4d;border-color:#a85168}
+.strip .cell.bay{background:#7a5a2e;border-color:#b98a44}
+.strip .cell.headway{background:#5b3f78;border-color:#8660ad}
+.strip .cell.sel{outline:2px solid #fff;outline-offset:1px;font-weight:bold}
+.modeSwitch{display:flex;gap:8px;margin-left:auto}
+.modeSwitch button{padding:7px 14px;font-size:13px}
+.modeSwitch button.active{background:var(--mint);color:#172c3c;font-weight:bold;border-color:var(--mint)}
+@media(max-width:980px){.dispatchGrid{grid-template-columns:minmax(0,1fr)}.right{display:grid;grid-template-columns:1fr 1fr;gap:12px}.right .sweep{grid-column:1/-1}}
+@media(max-width:560px){.dispatch{padding:14px}.right{grid-template-columns:1fr}.mast{flex-direction:column;align-items:flex-start;gap:10px}}

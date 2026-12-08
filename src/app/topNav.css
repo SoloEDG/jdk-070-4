@@ -1,0 +1,4 @@
+.topNav{max-width:1340px;margin:18px auto 0;padding:0 32px;display:flex;gap:8px}
+.topNav button{padding:8px 16px;font-size:13px;border-radius:20px}
+.topNav button.active{background:var(--mint);color:#172c3c;font-weight:bold;border-color:var(--mint)}
+@media(max-width:560px){.topNav{padding:0 14px}}

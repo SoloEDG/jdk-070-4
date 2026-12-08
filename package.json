@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "build": "vite build",
+    "test": "esbuild tests/index.ts --bundle --platform=node --format=esm --outfile=.tmp-test.mjs && node --test .tmp-test.mjs; status=$?; rm -f .tmp-test.mjs; exit $status"
   },
   "dependencies": {
     "react": "^19.2.0",
@@ -17,6 +18,7 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "typescript": "~5.9.3",
-    "vite": "^7.2.0"
+    "vite": "^7.2.0",
+    "esbuild": "0.28.2"
   }
 }
